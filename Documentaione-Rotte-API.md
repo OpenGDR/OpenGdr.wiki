@@ -17,10 +17,27 @@ Di seguito verranno elencate le rotte e la documentazione delle possibili variab
 
 ## Lista delle rotte disponibili
 
-### /auth/login
+### /api/auth/login [POST]
 Rotta per l'accesso
 #### Campi
 | chiave | note |
 | ---- | ---- |
-| email | obbligatoria |
-| password | obbligatoria |
+| email | obbligatorio |
+| password | obbligatorio |
+
+### /api/auth/recover [POST]
+Rotta per il recupero della password e l'invio della mail con l'url per il recupero
+#### Campi
+| chiave | note |
+| ---- | ---- |
+| email | obbligatorio |
+
+### /api/auth/recover-post [POST]
+Rotta per il cambio della password dopo ave rla recuperata
+#### Campi
+| chiave | note |
+| ---- | ---- |
+| token | obbligatorio |
+| email | obbligatorio |
+| password | obbligatorio |
+| password_confirmation | obbligatorio |
